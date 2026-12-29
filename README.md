@@ -1,5 +1,22 @@
 # 贴纸抽屉 / Sticker Drawer
 
+**您在Telegram里喜欢的贴纸现在可以轻松在各个app里发送了！**
+
+<table>
+  <tr>
+    <td align="center" width="31.6%"><img src="demo/qq.gif" width="100%" alt="在 QQ 聊天窗口里拖放贴纸"></td>
+    <td align="center" width="31.6%"><img src="demo/x.gif" width="100%" alt="在 X 私信中发送猫猫动图"></td>
+    <td align="center" width="36.8%"><img src="demo/messages.gif" width="100%" alt="在 iMessage 里拖入贴纸并发送"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>QQ</strong></td>
+    <td align="center"><strong>X</strong></td>
+    <td align="center"><strong>iMessage</strong></td>
+  </tr>
+</table>
+
+[下载最新版 / Download](https://github.com/MashiroCodfish/StickerDrawer/releases/latest)
+
 贴纸抽屉是一款非官方 iPhone 贴纸键盘，通过 [Telegram API](https://core.telegram.org/api/terms) 同步你选择的贴纸包和收藏。主 App 在本机把贴纸转换为 PNG 或循环 GIF，键盘可以把图片拖到支持图片拖放的聊天窗口。支持 iOS 16 及以上版本，可在简体中文和英语之间切换。
 
 Sticker Drawer is an unofficial iPhone keyboard for iOS 16 and later. It uses the Telegram API to sync selected sticker packs and favorites. The app converts stickers to PNG or animated GIF on your device. Drag a sticker into a compatible chat or long-press it to copy it. The interface supports English and Simplified Chinese.
