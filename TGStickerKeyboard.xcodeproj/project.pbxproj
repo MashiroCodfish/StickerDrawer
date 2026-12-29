@@ -1,0 +1,757 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		01BAE5652EE96C6C56FE12DE /* StickerPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052F486873193EE8C6D0D7B8 /* StickerPreview.swift */; };
+		F30000022EE96C6C00000002 /* OpenSSL.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = F30000012EE96C6C00000001 /* OpenSSL.xcframework */; };
+		0BA9D5D76A8BC5D015B555DC /* libvpx.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 77FACB2985560D928B7957D9 /* libvpx.xcframework */; };
+		13255A7F130A129606616A59 /* Credentials.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0364679E2B241C414ADC456A /* Credentials.swift */; };
+		16C30447A525E666771576BE /* PacksView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C44787D141C87775D0D8D684 /* PacksView.swift */; };
+		18B0F16032ABE43BEA18A083 /* KeyboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A34FBA80950EC1E90BC0841 /* KeyboardViewController.swift */; };
+		18E1EFFBFD39172135B58BE8 /* StickerActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3911BD6F03951B269D8A5333 /* StickerActions.swift */; };
+		1C55EEB1E507C754DD72BAC3 /* StickerLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25CDEB5368A64F41E4B0EE5 /* StickerLibrary.swift */; };
+		2C8ACBF57468CB2F5FF26688 /* StickerGlassLabel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F915C5E1414FF7A4878A1D6 /* StickerGlassLabel.swift */; };
+		3E8B9AF86961A64C689CACCF /* StickerPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69FF7D24458B90289DB0ABFC /* StickerPanel.swift */; };
+		47D04CEAEC93D9CDE925C4D2 /* StickerPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = 052F486873193EE8C6D0D7B8 /* StickerPreview.swift */; };
+		4ADDC9B2408C3C49104C6FD4 /* Telegram.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB4FA0C73A7213335F9E4CA8 /* Telegram.swift */; };
+		4ECBF19C072D2703E78C39DB /* StickerActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3911BD6F03951B269D8A5333 /* StickerActions.swift */; };
+		4FE351B4BBAF0805E5DF7E19 /* StickerConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D01A22DDEAA4996700BD960 /* StickerConverter.swift */; };
+		524690419CC1A0EF8A797683 /* Lottie in Frameworks */ = {isa = PBXBuildFile; productRef = 280A38C5C64444E3049B4A5E /* Lottie */; };
+		528A9EEDF577C9CA77211D0C /* PackArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1887CCF6187AB8D43D33B283 /* PackArtwork.swift */; };
+		57BB1278B4AA1BC33FD7ED9A /* StickerCells.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80804C7E0C3DF6F9088F9666 /* StickerCells.swift */; };
+		6464659647A7377EB6B0644B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DABBBDEA68C73C79F5D5DC6 /* Foundation.framework */; };
+		73EBC1264BFD40FE5DB92A4D /* WebmStickerDecoder.mm in Sources */ = {isa = PBXBuildFile; fileRef = D7E4F72F1540CF6E7F239CF9 /* WebmStickerDecoder.mm */; };
+		8DF9DA78454A85DD843131DF /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3DABBBDEA68C73C79F5D5DC6 /* Foundation.framework */; };
+		ABB329FEE017968A1958F93C /* StickerManagement.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB8263564521845180F66254 /* StickerManagement.swift */; };
+		B986503C64AE7150FB19BCC4 /* StickerLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = C25CDEB5368A64F41E4B0EE5 /* StickerLibrary.swift */; };
+		BD9719DF472AFAF815E7EAE4 /* Licenses in Resources */ = {isa = PBXBuildFile; fileRef = 8B76B903DEB8167C71160EAF /* Licenses */; };
+		BF22413C3DA9ABBBEFA7FC28 /* StickerScrollBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E4EE5A99B499A451DA7C525 /* StickerScrollBar.swift */; };
+		BF5DF068CE6F3E853BEF9C3F /* TDLibKit in Frameworks */ = {isa = PBXBuildFile; productRef = D63C0CA913B478EE8F4265A7 /* TDLibKit */; };
+		C5B2F6AE21F4C6013DFE994F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9657D9785692E29F48ADDC1C /* Assets.xcassets */; };
+		C5DE65C6C2634A5185EC0AC9 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 96AC161ACB9544DF8C23541D /* AppIcon.icon */; };
+		C6B17341D4AFC1909E47F5F1 /* Countdown.gif in Resources */ = {isa = PBXBuildFile; fileRef = C1C78CF6B18606971D0E01AB /* Countdown.gif */; };
+		D3CC5F1E84516B326463936E /* StickerDragApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92E39D669E012A0905C6CDAF /* StickerDragApp.swift */; };
+		E82D5FED59F2E4A35F6761CE /* Countdown.gif in Resources */ = {isa = PBXBuildFile; fileRef = C1C78CF6B18606971D0E01AB /* Countdown.gif */; };
+		E898EC6BE6146889FAFD5B82 /* StickerKeyboard.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 24DDC68BEB4161C8529F3800 /* StickerKeyboard.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A10000012EE96C6C00000001 /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000012EE96C6C00000001 /* AppLanguage.swift */; };
+		A10000022EE96C6C00000002 /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000012EE96C6C00000001 /* AppLanguage.swift */; };
+		A10000032EE96C6C00000003 /* KeyboardStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000022EE96C6C00000002 /* KeyboardStatus.swift */; };
+		A10000042EE96C6C00000004 /* KeyboardStatus.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000022EE96C6C00000002 /* KeyboardStatus.swift */; };
+		A10000052EE96C6C00000005 /* CountryCodes.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000032EE96C6C00000003 /* CountryCodes.swift */; };
+		A10000062EE96C6C00000006 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000042EE96C6C00000004 /* SignInView.swift */; };
+		A10000072EE96C6C00000007 /* KeyboardGuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000052EE96C6C00000005 /* KeyboardGuideView.swift */; };
+		A10000082EE96C6C00000008 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000062EE96C6C00000006 /* SettingsView.swift */; };
+		A10000092EE96C6C00000009 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A20000072EE96C6C00000007 /* PrivacyInfo.xcprivacy */; };
+		A10000102EE96C6C00000010 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A20000072EE96C6C00000007 /* PrivacyInfo.xcprivacy */; };
+		A10000112EE96C6C00000011 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A40000012EE96C6C00000001 /* Localizable.strings */; };
+		A10000122EE96C6C00000012 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = A40000012EE96C6C00000001 /* Localizable.strings */; };
+		A10000132EE96C6C00000013 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A40000022EE96C6C00000002 /* InfoPlist.strings */; };
+		A10000142EE96C6C00000014 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A40000032EE96C6C00000003 /* InfoPlist.strings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		AFBC02D5CD9B119D505399B4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F11204BA15E157AA5327EDD9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 67FD3867F1807F1698A636FD;
+			remoteInfo = StickerKeyboard;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		6F72DAA8149AEA4EE7D53474 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				E898EC6BE6146889FAFD5B82 /* StickerKeyboard.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		0364679E2B241C414ADC456A /* Credentials.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Credentials.swift; sourceTree = "<group>"; };
+		052F486873193EE8C6D0D7B8 /* StickerPreview.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerPreview.swift; sourceTree = "<group>"; };
+		1217CF12EC209206D5692EB8 /* StickerGroup.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = StickerGroup.entitlements; sourceTree = "<group>"; };
+		1887CCF6187AB8D43D33B283 /* PackArtwork.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PackArtwork.swift; sourceTree = "<group>"; };
+		24DDC68BEB4161C8529F3800 /* StickerKeyboard.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = StickerKeyboard.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		3911BD6F03951B269D8A5333 /* StickerActions.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerActions.swift; sourceTree = "<group>"; };
+		3CE8B5A1D5220BD5DCFFD10C /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		3DABBBDEA68C73C79F5D5DC6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		69FF7D24458B90289DB0ABFC /* StickerPanel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerPanel.swift; sourceTree = "<group>"; };
+		6A34FBA80950EC1E90BC0841 /* KeyboardViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardViewController.swift; sourceTree = "<group>"; };
+		6E4EE5A99B499A451DA7C525 /* StickerScrollBar.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerScrollBar.swift; sourceTree = "<group>"; };
+		F30000012EE96C6C00000001 /* OpenSSL.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = OpenSSL.xcframework; sourceTree = "<group>"; };
+		77FACB2985560D928B7957D9 /* libvpx.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = libvpx.xcframework; sourceTree = "<group>"; };
+		80804C7E0C3DF6F9088F9666 /* StickerCells.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerCells.swift; sourceTree = "<group>"; };
+		85C750C9D62927E5ADD30505 /* StickerDrag.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = StickerDrag.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8B76B903DEB8167C71160EAF /* Licenses */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = Licenses; sourceTree = "<group>"; };
+		92E39D669E012A0905C6CDAF /* StickerDragApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerDragApp.swift; sourceTree = "<group>"; };
+		9657D9785692E29F48ADDC1C /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		96AC161ACB9544DF8C23541D /* AppIcon.icon */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		9D01A22DDEAA4996700BD960 /* StickerConverter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerConverter.swift; sourceTree = "<group>"; };
+		9F915C5E1414FF7A4878A1D6 /* StickerGlassLabel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerGlassLabel.swift; sourceTree = "<group>"; };
+		AAC59835D3EB45518DA1BD47 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BB4FA0C73A7213335F9E4CA8 /* Telegram.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Telegram.swift; sourceTree = "<group>"; };
+		BB8263564521845180F66254 /* StickerManagement.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerManagement.swift; sourceTree = "<group>"; };
+		C1C78CF6B18606971D0E01AB /* Countdown.gif */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.gif; path = Countdown.gif; sourceTree = "<group>"; };
+		C25CDEB5368A64F41E4B0EE5 /* StickerLibrary.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = StickerLibrary.swift; sourceTree = "<group>"; };
+		C44787D141C87775D0D8D684 /* PacksView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PacksView.swift; sourceTree = "<group>"; };
+		D2D1167F3A68A8F9E41CECD1 /* WebmStickerDecoder.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = WebmStickerDecoder.h; sourceTree = "<group>"; };
+		D7E4F72F1540CF6E7F239CF9 /* WebmStickerDecoder.mm */ = {isa = PBXFileReference; includeInIndex = 1; path = WebmStickerDecoder.mm; sourceTree = "<group>"; };
+		A20000012EE96C6C00000001 /* AppLanguage.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppLanguage.swift; sourceTree = "<group>"; };
+		A20000022EE96C6C00000002 /* KeyboardStatus.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardStatus.swift; sourceTree = "<group>"; };
+		A20000032EE96C6C00000003 /* CountryCodes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CountryCodes.swift; sourceTree = "<group>"; };
+		A20000042EE96C6C00000004 /* SignInView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
+		A20000052EE96C6C00000005 /* KeyboardGuideView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyboardGuideView.swift; sourceTree = "<group>"; };
+		A20000062EE96C6C00000006 /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		A20000072EE96C6C00000007 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A20000082EE96C6C00000008 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A20000092EE96C6C00000009 /* Base.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Base.xcconfig; sourceTree = "<group>"; };
+		A20000102EE96C6C00000010 /* Local.xcconfig.example */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = Local.xcconfig.example; sourceTree = "<group>"; };
+		A20000112EE96C6C00000011 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A20000122EE96C6C00000012 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "en.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		A20000132EE96C6C00000013 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		A20000142EE96C6C00000014 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "en.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		A20000152EE96C6C00000015 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		A20000162EE96C6C00000016 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = "en.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		0FFFFEF49B562A29CB848381 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6464659647A7377EB6B0644B /* Foundation.framework in Frameworks */,
+				F30000022EE96C6C00000002 /* OpenSSL.xcframework in Frameworks */,
+				BF5DF068CE6F3E853BEF9C3F /* TDLibKit in Frameworks */,
+				524690419CC1A0EF8A797683 /* Lottie in Frameworks */,
+				0BA9D5D76A8BC5D015B555DC /* libvpx.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2E4F91AE55E13CBC46250C3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8DF9DA78454A85DD843131DF /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		21227B83068358A0F84BE585 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				85C750C9D62927E5ADD30505 /* StickerDrag.app */,
+				24DDC68BEB4161C8529F3800 /* StickerKeyboard.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3799B23FD74D849364BAFAD5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				48F293F952F393DEA1B8C1EB /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		48F293F952F393DEA1B8C1EB /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				3DABBBDEA68C73C79F5D5DC6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		499B992732A8CD630ACB3855 /* WebmParser */ = {
+			isa = PBXGroup;
+			children = (
+				D2D1167F3A68A8F9E41CECD1 /* WebmStickerDecoder.h */,
+				D7E4F72F1540CF6E7F239CF9 /* WebmStickerDecoder.mm */,
+			);
+			name = WebmParser;
+			path = WebmParser;
+			sourceTree = "<group>";
+		};
+		4B29FFC3A779E46528DC6067 /* Keyboard */ = {
+			isa = PBXGroup;
+			children = (
+				6A34FBA80950EC1E90BC0841 /* KeyboardViewController.swift */,
+				C1C78CF6B18606971D0E01AB /* Countdown.gif */,
+				AAC59835D3EB45518DA1BD47 /* Info.plist */,
+				A40000032EE96C6C00000003 /* InfoPlist.strings */,
+				80804C7E0C3DF6F9088F9666 /* StickerCells.swift */,
+				69FF7D24458B90289DB0ABFC /* StickerPanel.swift */,
+				6E4EE5A99B499A451DA7C525 /* StickerScrollBar.swift */,
+				9F915C5E1414FF7A4878A1D6 /* StickerGlassLabel.swift */,
+			);
+			name = Keyboard;
+			path = Keyboard;
+			sourceTree = "<group>";
+		};
+		8B8853CA07B53742BC6B46A5 /* Host */ = {
+			isa = PBXGroup;
+			children = (
+				92E39D669E012A0905C6CDAF /* StickerDragApp.swift */,
+				A20000082EE96C6C00000008 /* Info.plist */,
+				A40000022EE96C6C00000002 /* InfoPlist.strings */,
+				9657D9785692E29F48ADDC1C /* Assets.xcassets */,
+				96AC161ACB9544DF8C23541D /* AppIcon.icon */,
+				0364679E2B241C414ADC456A /* Credentials.swift */,
+				A20000032EE96C6C00000003 /* CountryCodes.swift */,
+				9D01A22DDEAA4996700BD960 /* StickerConverter.swift */,
+				BB4FA0C73A7213335F9E4CA8 /* Telegram.swift */,
+				8B76B903DEB8167C71160EAF /* Licenses */,
+				1887CCF6187AB8D43D33B283 /* PackArtwork.swift */,
+				C44787D141C87775D0D8D684 /* PacksView.swift */,
+				A20000042EE96C6C00000004 /* SignInView.swift */,
+				A20000052EE96C6C00000005 /* KeyboardGuideView.swift */,
+				A20000062EE96C6C00000006 /* SettingsView.swift */,
+				BB8263564521845180F66254 /* StickerManagement.swift */,
+			);
+			name = Host;
+			path = Host;
+			sourceTree = "<group>";
+		};
+		8D8BE79C3A3A41CC0B24A7E1 = {
+			isa = PBXGroup;
+			children = (
+				21227B83068358A0F84BE585 /* Products */,
+				3799B23FD74D849364BAFAD5 /* Frameworks */,
+				A30000012EE96C6C00000001 /* Config */,
+				8B8853CA07B53742BC6B46A5 /* Host */,
+				4B29FFC3A779E46528DC6067 /* Keyboard */,
+				EA136DBF9BF5CAA35D52894F /* Shared */,
+				A8CA5C43A2C4FCEEF0876D4E /* Vendor */,
+				3CE8B5A1D5220BD5DCFFD10C /* LICENSE */,
+			);
+			sourceTree = "<group>";
+		};
+		A30000012EE96C6C00000001 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				A20000092EE96C6C00000009 /* Base.xcconfig */,
+				A20000102EE96C6C00000010 /* Local.xcconfig.example */,
+			);
+			name = Config;
+			path = Config;
+			sourceTree = "<group>";
+		};
+		A8CA5C43A2C4FCEEF0876D4E /* Vendor */ = {
+			isa = PBXGroup;
+			children = (
+				F30000012EE96C6C00000001 /* OpenSSL.xcframework */,
+				77FACB2985560D928B7957D9 /* libvpx.xcframework */,
+				499B992732A8CD630ACB3855 /* WebmParser */,
+			);
+			name = Vendor;
+			path = Vendor;
+			sourceTree = "<group>";
+		};
+		EA136DBF9BF5CAA35D52894F /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				1217CF12EC209206D5692EB8 /* StickerGroup.entitlements */,
+				A20000072EE96C6C00000007 /* PrivacyInfo.xcprivacy */,
+				A40000012EE96C6C00000001 /* Localizable.strings */,
+				A20000012EE96C6C00000001 /* AppLanguage.swift */,
+				A20000022EE96C6C00000002 /* KeyboardStatus.swift */,
+				C25CDEB5368A64F41E4B0EE5 /* StickerLibrary.swift */,
+				052F486873193EE8C6D0D7B8 /* StickerPreview.swift */,
+				3911BD6F03951B269D8A5333 /* StickerActions.swift */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3A70B2F09D0A95A99ACB9147 /* StickerDrag */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FDEFE832B7EE031994DD07B1 /* Build configuration list for PBXNativeTarget "StickerDrag" */;
+			buildPhases = (
+				FC594F9CA60F1B49B155BBD8 /* Sources */,
+				0FFFFEF49B562A29CB848381 /* Frameworks */,
+				446D5DF8B4513A4E82B3C4DC /* Resources */,
+				6F72DAA8149AEA4EE7D53474 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				709D227052590C3F80D676CE /* PBXTargetDependency */,
+			);
+			name = StickerDrag;
+			packageProductDependencies = (
+				D63C0CA913B478EE8F4265A7 /* TDLibKit */,
+				280A38C5C64444E3049B4A5E /* Lottie */,
+			);
+			productName = StickerDrag;
+			productReference = 85C750C9D62927E5ADD30505 /* StickerDrag.app */;
+			productType = "com.apple.product-type.application";
+		};
+		67FD3867F1807F1698A636FD /* StickerKeyboard */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = CF496E0F2D5998200ED2EEE2 /* Build configuration list for PBXNativeTarget "StickerKeyboard" */;
+			buildPhases = (
+				F2B2EE87DAC317647BE512DB /* Sources */,
+				F2E4F91AE55E13CBC46250C3 /* Frameworks */,
+				64930B672E8DA87A420316C4 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = StickerKeyboard;
+			productName = StickerKeyboard;
+			productReference = 24DDC68BEB4161C8529F3800 /* StickerKeyboard.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F11204BA15E157AA5327EDD9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 2700;
+			};
+			buildConfigurationList = BC4034725158CE309715A343 /* Build configuration list for PBXProject "TGStickerKeyboard" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"zh-Hans",
+				en,
+				Base,
+			);
+			mainGroup = 8D8BE79C3A3A41CC0B24A7E1;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				BF94CBE6BDC7515E298AAEA1 /* XCRemoteSwiftPackageReference "TDLibKit" */,
+				D954325F4AF022F31BEA85B7 /* XCRemoteSwiftPackageReference "lottie-spm" */,
+			);
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 21227B83068358A0F84BE585 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3A70B2F09D0A95A99ACB9147 /* StickerDrag */,
+				67FD3867F1807F1698A636FD /* StickerKeyboard */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		446D5DF8B4513A4E82B3C4DC /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5B2F6AE21F4C6013DFE994F /* Assets.xcassets in Resources */,
+				C5DE65C6C2634A5185EC0AC9 /* AppIcon.icon in Resources */,
+				BD9719DF472AFAF815E7EAE4 /* Licenses in Resources */,
+				C6B17341D4AFC1909E47F5F1 /* Countdown.gif in Resources */,
+				A10000092EE96C6C00000009 /* PrivacyInfo.xcprivacy in Resources */,
+				A10000112EE96C6C00000011 /* Localizable.strings in Resources */,
+				A10000132EE96C6C00000013 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		64930B672E8DA87A420316C4 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E82D5FED59F2E4A35F6761CE /* Countdown.gif in Resources */,
+				A10000102EE96C6C00000010 /* PrivacyInfo.xcprivacy in Resources */,
+				A10000122EE96C6C00000012 /* Localizable.strings in Resources */,
+				A10000142EE96C6C00000014 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F2B2EE87DAC317647BE512DB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18B0F16032ABE43BEA18A083 /* KeyboardViewController.swift in Sources */,
+				A10000022EE96C6C00000002 /* AppLanguage.swift in Sources */,
+				A10000042EE96C6C00000004 /* KeyboardStatus.swift in Sources */,
+				B986503C64AE7150FB19BCC4 /* StickerLibrary.swift in Sources */,
+				01BAE5652EE96C6C56FE12DE /* StickerPreview.swift in Sources */,
+				57BB1278B4AA1BC33FD7ED9A /* StickerCells.swift in Sources */,
+				3E8B9AF86961A64C689CACCF /* StickerPanel.swift in Sources */,
+				4ECBF19C072D2703E78C39DB /* StickerActions.swift in Sources */,
+				BF22413C3DA9ABBBEFA7FC28 /* StickerScrollBar.swift in Sources */,
+				2C8ACBF57468CB2F5FF26688 /* StickerGlassLabel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FC594F9CA60F1B49B155BBD8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D3CC5F1E84516B326463936E /* StickerDragApp.swift in Sources */,
+				73EBC1264BFD40FE5DB92A4D /* WebmStickerDecoder.mm in Sources */,
+				A10000012EE96C6C00000001 /* AppLanguage.swift in Sources */,
+				A10000032EE96C6C00000003 /* KeyboardStatus.swift in Sources */,
+				1C55EEB1E507C754DD72BAC3 /* StickerLibrary.swift in Sources */,
+				13255A7F130A129606616A59 /* Credentials.swift in Sources */,
+				A10000052EE96C6C00000005 /* CountryCodes.swift in Sources */,
+				4FE351B4BBAF0805E5DF7E19 /* StickerConverter.swift in Sources */,
+				4ADDC9B2408C3C49104C6FD4 /* Telegram.swift in Sources */,
+				47D04CEAEC93D9CDE925C4D2 /* StickerPreview.swift in Sources */,
+				528A9EEDF577C9CA77211D0C /* PackArtwork.swift in Sources */,
+				16C30447A525E666771576BE /* PacksView.swift in Sources */,
+				A10000062EE96C6C00000006 /* SignInView.swift in Sources */,
+				A10000072EE96C6C00000007 /* KeyboardGuideView.swift in Sources */,
+				A10000082EE96C6C00000008 /* SettingsView.swift in Sources */,
+				18E1EFFBFD39172135B58BE8 /* StickerActions.swift in Sources */,
+				ABB329FEE017968A1958F93C /* StickerManagement.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		709D227052590C3F80D676CE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = StickerKeyboard;
+			target = 67FD3867F1807F1698A636FD /* StickerKeyboard */;
+			targetProxy = AFBC02D5CD9B119D505399B4 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		A40000012EE96C6C00000001 /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A20000112EE96C6C00000011 /* zh-Hans */,
+				A20000122EE96C6C00000012 /* en */,
+			);
+			name = Localizable.strings;
+			sourceTree = "<group>";
+		};
+		A40000022EE96C6C00000002 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A20000132EE96C6C00000013 /* zh-Hans */,
+				A20000142EE96C6C00000014 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		A40000032EE96C6C00000003 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				A20000152EE96C6C00000015 /* zh-Hans */,
+				A20000162EE96C6C00000016 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		20E10620BEC1A5D29CEA0CC6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A20000092EE96C6C00000009 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Shared/StickerGroup.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 30;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		27DA1337EF9CAB7E805B1A61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A20000092EE96C6C00000009 /* Base.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_ENTITLEMENTS = Shared/StickerGroup.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 30;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		7BD7FF79254EBE16EA824F31 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Keyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "贴纸抽屉";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "将你选择的贴纸保存到相册。";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HOST_BUNDLE_IDENTIFIER).keyboard";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9569A1EBE9838480F8463B7F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Host/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "贴纸抽屉";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "将你选择的贴纸保存到相册。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HOST_BUNDLE_IDENTIFIER)";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Vendor/WebmParser/WebmStickerDecoder.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		99C9EF1AA5BF544E21B5EC0B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Host/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "贴纸抽屉";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "将你选择的贴纸保存到相册。";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-lc++",
+					"-lz",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HOST_BUNDLE_IDENTIFIER)";
+				SDKROOT = iphoneos;
+				SWIFT_OBJC_BRIDGING_HEADER = Vendor/WebmParser/WebmStickerDecoder.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		D6D58D4268942B17725372E6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Keyboard/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "贴纸抽屉";
+				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "将你选择的贴纸保存到相册。";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "$(HOST_BUNDLE_IDENTIFIER).keyboard";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BC4034725158CE309715A343 /* Build configuration list for PBXProject "TGStickerKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				20E10620BEC1A5D29CEA0CC6 /* Debug */,
+				27DA1337EF9CAB7E805B1A61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		CF496E0F2D5998200ED2EEE2 /* Build configuration list for PBXNativeTarget "StickerKeyboard" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D6D58D4268942B17725372E6 /* Release */,
+				7BD7FF79254EBE16EA824F31 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FDEFE832B7EE031994DD07B1 /* Build configuration list for PBXNativeTarget "StickerDrag" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9569A1EBE9838480F8463B7F /* Release */,
+				99C9EF1AA5BF544E21B5EC0B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BF94CBE6BDC7515E298AAEA1 /* XCRemoteSwiftPackageReference "TDLibKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swiftgram/TDLibKit.git";
+			requirement = {
+				kind = exactVersion;
+				version = "1.5.2-tdlib-1.8.66-07d3a097";
+			};
+		};
+		D954325F4AF022F31BEA85B7 /* XCRemoteSwiftPackageReference "lottie-spm" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/airbnb/lottie-spm.git";
+			requirement = {
+				kind = exactVersion;
+				version = 4.5.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		280A38C5C64444E3049B4A5E /* Lottie */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D954325F4AF022F31BEA85B7 /* XCRemoteSwiftPackageReference "lottie-spm" */;
+			productName = Lottie;
+		};
+		D63C0CA913B478EE8F4265A7 /* TDLibKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BF94CBE6BDC7515E298AAEA1 /* XCRemoteSwiftPackageReference "TDLibKit" */;
+			productName = TDLibKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = F11204BA15E157AA5327EDD9 /* Project object */;
+}

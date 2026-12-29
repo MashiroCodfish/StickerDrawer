@@ -1,0 +1,33 @@
+{
+  "originHash" : "31d7beabf88f79652af7abac0d1eae1335bddfae647b3bd635ec4ab31eec199e",
+  "pins" : [
+    {
+      "identity" : "lottie-spm",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/airbnb/lottie-spm.git",
+      "state" : {
+        "revision" : "04f2fd18cc9404a0a0917265a449002674f24ec9",
+        "version" : "4.5.2"
+      }
+    },
+    {
+      "identity" : "tdlibframework",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swiftgram/TDLibFramework",
+      "state" : {
+        "revision" : "efd2ea40a4b1db22042f8066f5f5a05f7355ed41",
+        "version" : "1.8.66-07d3a097"
+      }
+    },
+    {
+      "identity" : "tdlibkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swiftgram/TDLibKit.git",
+      "state" : {
+        "revision" : "8cac7f1e120edb037cde0f287152c2a8262166a0",
+        "version" : "1.5.2-tdlib-1.8.66-07d3a097"
+      }
+    }
+  ],
+  "version" : 3
+}

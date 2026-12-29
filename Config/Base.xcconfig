@@ -1,0 +1,10 @@
+// Shared build settings for Sticker Drawer (贴纸抽屉).
+// Copy Config/Local.xcconfig.example to Config/Local.xcconfig to embed your
+// Telegram API credentials or override bundle/signing settings before release.
+
+HOST_BUNDLE_IDENTIFIER = io.github.mashirocodfish.stickerdrawer
+APP_GROUP_ID = group.$(HOST_BUNDLE_IDENTIFIER)
+TELEGRAM_API_ID = 0
+TELEGRAM_API_HASH =
+
+#include? "Local.xcconfig"
