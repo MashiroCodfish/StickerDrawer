@@ -28,11 +28,6 @@ Sticker Drawer is an unofficial iPhone keyboard for iOS 16 and later. It uses th
 3. In iOS, go to **Settings → General → Keyboard → Keyboards → Add New Keyboard**. Choose **Sticker Drawer** and turn on **Allow Full Access**.
 4. Press and hold a sticker, then drag it into the chat. If the app doesn’t support drag and drop, hold the sticker and choose **Copy** or **Share**.
 
-## To-do list
-
-- [ ] Support importing stickers from the photo library, folders, archives, and external links.
-- [ ] Open beta testing through TestFlight and release Sticker Drawer on the App Store.
-
 ## Build from source
 
 Use an Apple silicon Mac with Xcode and the iOS 26 SDK or later. From the project root, run the following commands. The script downloads and verifies libvpx and OpenSSL, then builds them for iPhone and the arm64 simulator. [Package.resolved](TGStickerKeyboard.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved) pins Swift package versions.
@@ -51,6 +46,11 @@ open TGStickerKeyboard.xcodeproj
 ./Scripts/package-ipa.sh StickerDrawer.ipa
 ./Scripts/package-ipa.sh StickerDrawer-embedded.ipa --embed-telegram-api
 ```
+
+## To-do list
+
+· Support importing stickers from the photo library, folders, archives, and external links.<br>
+· Open beta testing through TestFlight and release Sticker Drawer on the App Store.
 
 ## Source and licenses
 

@@ -28,11 +28,6 @@
 3. 在系统「设置 → 通用 → 键盘 → 键盘 → 添加新键盘」中选择贴纸抽屉，再开启「允许完全访问」。
 4. 按住贴纸拖入聊天窗口。接收应用不支持拖放时，可以长按复制或分享。
 
-## 待做清单
-
-- [ ] 支持从图库、文件夹、压缩包和外部链接导入贴纸。
-- [ ] 通过 TestFlight 开放测试，并在 App Store 上架。
-
 ## 从源码构建
 
 需要 Apple Silicon Mac、完整的 Xcode 和 iOS 26 或更新的 SDK。首次构建先在项目根目录运行以下命令。脚本下载并校验 libvpx 和 OpenSSL，分别为 iPhone 和 arm64 模拟器构建。Swift Package Manager 的版本记录在 [Package.resolved](TGStickerKeyboard.xcodeproj/project.xcworkspace/xcshareddata/swiftpm/Package.resolved)。
@@ -51,6 +46,11 @@ open TGStickerKeyboard.xcodeproj
 ./Scripts/package-ipa.sh StickerDrawer.ipa
 ./Scripts/package-ipa.sh StickerDrawer-embedded.ipa --embed-telegram-api
 ```
+
+## 待做清单
+
+· 支持从图库、文件夹、压缩包和外部链接导入贴纸。<br>
+· 通过 TestFlight 开放测试，并在 App Store 上架。
 
 ## 源码和许可
 
