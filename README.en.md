@@ -23,12 +23,10 @@ Sticker Drawer is an unofficial iPhone keyboard for iOS 16 and later. It uses th
 
 ## Install and use
 
-1. When sideloading the IPA, re-sign the app and its keyboard extension. Keep `PlugIns/StickerKeyboard.appex` and use the same App Group for both targets. A container that only runs the main app cannot add the keyboard to iOS.
-2. Sign in with your Telegram phone number and enable the packs you want in **My Stickers**. Once the app finishes downloading and converting your stickers, you can use them offline.
-3. In iOS, go to **Settings → General → Keyboard → Keyboards → Add New Keyboard**. Choose **Sticker Drawer** and turn on **Allow Full Access**. Go back to **Settings → Keyboard Setup & Test** in the app, then hold the globe key to switch to Sticker Drawer.
-4. Drag a sticker into the chat. If the app doesn’t support drag and drop, hold the sticker and choose **Copy** or **Share**. Some apps display animated stickers as still images.
-
-The main app connects directly to Telegram through TDLib and stores your session in its private directory. The keyboard uses Full Access to read and save local stickers and preferences. It never connects to the internet or reads your messages or clipboard. Clearing synced data removes your local favorites and removal history without changing your Telegram account.
+1. Sideload the IPA. Re-sign both the main app and the keyboard extension. Keep `PlugIns/StickerKeyboard.appex` and use the same valid App Group for both targets. LiveContainer is not supported.
+2. Sign in with your existing Telegram account. In **My Stickers**, sync the sticker packs you want to use.
+3. In iOS, go to **Settings → General → Keyboard → Keyboards → Add New Keyboard**. Choose **Sticker Drawer** and turn on **Allow Full Access**.
+4. Press and hold a sticker, then drag it into the chat. If the app doesn’t support drag and drop, hold the sticker and choose **Copy** or **Share**.
 
 ## Build from source
 
